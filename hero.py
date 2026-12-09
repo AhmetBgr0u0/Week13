@@ -8,5 +8,7 @@ def new_hero(name):
 
 def adventure():
     gold = random.randint(5, 30)
-    enemy = random.choice(["slime", "goblin", "bat"])
+    enemy = random.choice(["slime", "goblin", "bat","dragon"])
     return gold, enemy
+def level_for(gold):
+    return 1 + gold // 50
